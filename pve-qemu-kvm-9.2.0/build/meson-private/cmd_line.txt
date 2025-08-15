@@ -1,0 +1,44 @@
+[options]
+docdir = /usr/share/doc/pve-qemu-kvm
+localstatedir = /var
+prefix = /usr
+sysconfdir = /etc
+qemu_suffix = kvm
+pkgversion = pve-qemu-kvm_9.2.0-1
+audio_drv_list = alsa
+datadir = /usr/share
+libexecdir = /usr/lib/kvm
+capstone = disabled
+gtk = enabled
+guest_agent = disabled
+guest_agent_msi = disabled
+libnfs = disabled
+libssh = disabled
+sdl = disabled
+smartcard = disabled
+strip = false
+xen = disabled
+curl = enabled
+glusterfs = enabled
+gnutls = enabled
+libiscsi = enabled
+libusb = enabled
+linux_aio = enabled
+linux_io_uring = enabled
+numa = enabled
+opengl = enabled
+rbd = enabled
+seccomp = enabled
+slirp = enabled
+spice = enabled
+usb_redir = enabled
+virglrenderer = enabled
+virtfs = enabled
+zstd = enabled
+docs = enabled
+plugins = true
+wrap_mode = nodownload
+
+[properties]
+native_file = ['/root/qve-iso-build/submodules/pve-qemu/pve-qemu-kvm-9.2.0/build/config-meson.cross']
+

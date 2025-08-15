@@ -1,0 +1,2 @@
+git clone git://git.proxmox.com/git/pve-qemu.git
+git checkout 06b92e35c2bb36925e8f13685b1fd926e0ccfbbc

@@ -1,0 +1,795 @@
+# QEMU configure log Mon Jul 28 09:28:09 AM CST 2025
+# Configured with: '/root/qve-iso-build/submodules/pve-qemu/pve-qemu-kvm-9.2.0/configure' '--disable-download' '--docdir=/usr/share/doc/pve-qemu-kvm' '--localstatedir=/var' '--prefix=/usr' '--sysconfdir=/etc' '--with-suffix=kvm' '--with-pkgversion=pve-qemu-kvm_9.2.0-1' '--audio-drv-list=alsa' '--datadir=/usr/share' '--libexecdir=/usr/lib/kvm' '--disable-capstone' '--enable-gtk' '--disable-guest-agent' '--disable-guest-agent-msi' '--disable-libnfs' '--disable-libssh' '--disable-sdl' '--disable-smartcard' '--disable-strip' '--disable-xen' '--enable-curl' '--enable-docs' '--enable-glusterfs' '--enable-gnutls' '--enable-libiscsi' '--enable-libusb' '--enable-linux-aio' '--enable-linux-io-uring' '--enable-numa' '--enable-opengl' '--enable-rbd' '--enable-seccomp' '--enable-slirp' '--enable-spice' '--enable-usb-redir' '--enable-virglrenderer' '--enable-virtfs' '--enable-zstd'
+
+#
+cc -g -O2 -ffile-prefix-map=/root/qve-iso-build/submodules/pve-qemu/pve-qemu-kvm-9.2.0=. -fstack-protector-strong -Wformat -Werror=format-security -Wall -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+cc -g -O2 -ffile-prefix-map=/root/qve-iso-build/submodules/pve-qemu/pve-qemu-kvm-9.2.0=. -fstack-protector-strong -Wformat -Werror=format-security -Wall -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+config-temp/qemu-conf.c:2:2: error: #error __i386__ not defined
+    2 | #error __i386__ not defined
+      |  ^~~~~
+cc -g -O2 -ffile-prefix-map=/root/qve-iso-build/submodules/pve-qemu/pve-qemu-kvm-9.2.0=. -fstack-protector-strong -Wformat -Werror=format-security -Wall -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+config-temp/qemu-conf.c:2:2: error: #error __x86_64__ not defined
+    2 | #error __x86_64__ not defined
+      |  ^~~~~
+cc -g -O2 -ffile-prefix-map=/root/qve-iso-build/submodules/pve-qemu/pve-qemu-kvm-9.2.0=. -fstack-protector-strong -Wformat -Werror=format-security -Wall -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+config-temp/qemu-conf.c:2:2: error: #error __sparc__ not defined
+    2 | #error __sparc__ not defined
+      |  ^~~~~
+cc -g -O2 -ffile-prefix-map=/root/qve-iso-build/submodules/pve-qemu/pve-qemu-kvm-9.2.0=. -fstack-protector-strong -Wformat -Werror=format-security -Wall -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+config-temp/qemu-conf.c:2:2: error: #error _ARCH_PPC not defined
+    2 | #error _ARCH_PPC not defined
+      |  ^~~~~
+cc -g -O2 -ffile-prefix-map=/root/qve-iso-build/submodules/pve-qemu/pve-qemu-kvm-9.2.0=. -fstack-protector-strong -Wformat -Werror=format-security -Wall -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+config-temp/qemu-conf.c:2:2: error: #error __mips__ not defined
+    2 | #error __mips__ not defined
+      |  ^~~~~
+cc -g -O2 -ffile-prefix-map=/root/qve-iso-build/submodules/pve-qemu/pve-qemu-kvm-9.2.0=. -fstack-protector-strong -Wformat -Werror=format-security -Wall -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+config-temp/qemu-conf.c:2:2: error: #error __s390__ not defined
+    2 | #error __s390__ not defined
+      |  ^~~~~
+cc -g -O2 -ffile-prefix-map=/root/qve-iso-build/submodules/pve-qemu/pve-qemu-kvm-9.2.0=. -fstack-protector-strong -Wformat -Werror=format-security -Wall -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+config-temp/qemu-conf.c:2:2: error: #error __riscv not defined
+    2 | #error __riscv not defined
+      |  ^~~~~
+cc -g -O2 -ffile-prefix-map=/root/qve-iso-build/submodules/pve-qemu/pve-qemu-kvm-9.2.0=. -fstack-protector-strong -Wformat -Werror=format-security -Wall -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+config-temp/qemu-conf.c:2:2: error: #error __arm__ not defined
+    2 | #error __arm__ not defined
+      |  ^~~~~
+cc -g -O2 -ffile-prefix-map=/root/qve-iso-build/submodules/pve-qemu/pve-qemu-kvm-9.2.0=. -fstack-protector-strong -Wformat -Werror=format-security -Wall -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+cc -g -O2 -ffile-prefix-map=/root/qve-iso-build/submodules/pve-qemu/pve-qemu-kvm-9.2.0=. -fstack-protector-strong -Wformat -Werror=format-security -Wall -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+cc -g -O2 -ffile-prefix-map=/root/qve-iso-build/submodules/pve-qemu/pve-qemu-kvm-9.2.0=. -fstack-protector-strong -Wformat -Werror=format-security -Wall -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+cc -g -O2 -ffile-prefix-map=/root/qve-iso-build/submodules/pve-qemu/pve-qemu-kvm-9.2.0=. -fstack-protector-strong -Wformat -Werror=format-security -Wall -Werror -fPIE -DPIE -o config-temp/qemu-conf.exe config-temp/qemu-conf.c -pie
+cc -g -O2 -ffile-prefix-map=/root/qve-iso-build/submodules/pve-qemu/pve-qemu-kvm-9.2.0=. -fstack-protector-strong -Wformat -Werror=format-security -Wall -o config-temp/qemu-conf.exe config-temp/qemu-conf.c
+config-temp/qemu-conf.c:2:3: error: #error LITTLE
+    2 | # error LITTLE
+      |   ^~~~~
+cc -o config-temp/qemu-conf.exe config-temp/qemu-conf.c -static
+aarch64-linux-gnu-gcc -mbig-endian -o config-temp/qemu-conf.exe config-temp/qemu-conf.c -static
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/crt1.o: compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/crt1.o
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/crti.o: compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/crti.o
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/crtbeginT.o: compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/crtbeginT.o
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(libc-start.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(libc-start.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(check_fds.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(check_fds.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(libc-tls.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(libc-tls.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(errno.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(errno.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(setjmp.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(setjmp.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sigjmp.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sigjmp.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sigprocmask.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sigprocmask.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(abort.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(abort.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(cxa_atexit.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(cxa_atexit.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(exit.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(exit.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(libc_fatal.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(libc_fatal.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(lowlevellock.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(lowlevellock.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(nptl_deallocate_tsd.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(nptl_deallocate_tsd.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(nptl_nthreads.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(nptl_nthreads.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_keys.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_keys.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_sigmask.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_sigmask.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(malloc.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(malloc.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memcpy.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memcpy.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memset.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memset.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strchrnul.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strchrnul.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strcmp.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strcmp.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strlen.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strlen.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memcpy_a64fx.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memcpy_a64fx.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memcpy_generic.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memcpy_generic.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memcpy_mops.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memcpy_mops.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memcpy_sve.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memcpy_sve.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memcpy_thunderx.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memcpy_thunderx.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memcpy_thunderx2.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memcpy_thunderx2.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memset_a64fx.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memset_a64fx.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memset_emag.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memset_emag.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memset_generic.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memset_generic.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memset_kunpeng.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memset_kunpeng.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memset_mops.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memset_mops.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memset_zva64.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memset_zva64.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strlen_asimd.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strlen_asimd.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strlen_generic.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strlen_generic.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(clock_gettime.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(clock_gettime.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(_exit.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(_exit.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(environ.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(environ.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(fstat64.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(fstat64.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(fstatat64.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(fstatat64.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(close_nocancel.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(close_nocancel.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(fcntl_nocancel.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(fcntl_nocancel.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(open64_nocancel.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(open64_nocancel.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(read_nocancel.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(read_nocancel.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(brk.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(brk.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sbrk.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sbrk.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(mmap64.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(mmap64.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(munmap.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(munmap.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(mprotect.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(mprotect.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(madvise.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(madvise.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(getsysstats.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(getsysstats.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(single_threaded.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(single_threaded.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(prctl.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(prctl.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(mremap.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(mremap.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sysinfo.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sysinfo.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(__mtag_tag_zero_region.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(__mtag_tag_zero_region.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(__mtag_tag_region.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(__mtag_tag_region.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(malloc-hugepages.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(malloc-hugepages.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(stack_chk_fail.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(stack_chk_fail.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(fortify_fail.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(fortify_fail.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-debug.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-debug.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-debug-symbols.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-debug-symbols.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-tls.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-tls.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-tls_init_tp.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-tls_init_tp.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-tunables.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-tunables.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-rseq-symbols.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-rseq-symbols.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-early_allocate.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-early_allocate.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-error.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-error.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-support.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-support.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(enbl-secure.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(enbl-secure.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(libc_early_init.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(libc_early_init.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(init-first.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(init-first.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sysdep.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sysdep.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(assert.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(assert.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(ctype-info.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(ctype-info.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dcgettext.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dcgettext.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dcigettext.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dcigettext.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(finddomain.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(finddomain.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(loadmsgcat.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(loadmsgcat.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(localealias.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(localealias.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(l10nflist.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(l10nflist.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(explodename.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(explodename.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(plural.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(plural.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(plural-exp.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(plural-exp.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(hash-string.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(hash-string.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(__longjmp.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(__longjmp.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(raise.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(raise.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sigaction.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sigaction.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(libc_sigaction.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(libc_sigaction.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(getenv.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(getenv.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(getrandom.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(getrandom.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(msort.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(msort.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(qsort.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(qsort.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(setenv.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(setenv.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strtoul.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strtoul.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strtoul_l.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strtoul_l.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(grouping.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(grouping.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(asprintf.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(asprintf.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(fprintf.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(fprintf.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(vfprintf-internal.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(vfprintf-internal.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(errname.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(errname.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(fxprintf.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(fxprintf.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(printf-parsemb.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(printf-parsemb.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(iofclose.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(iofclose.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(iofflush.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(iofflush.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(iofopen.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(iofopen.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(iofputs.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(iofputs.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(iofwrite.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(iofwrite.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(iopadn.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(iopadn.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wfileops.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wfileops.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(iofwide.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(iofwide.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(vasprintf.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(vasprintf.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(vtables.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(vtables.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(iofgets_u.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(iofgets_u.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(fileops.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(fileops.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(genops.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(genops.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(stdfiles.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(stdfiles.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(stdio.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(stdio.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strops.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strops.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(alloca_cutoff.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(alloca_cutoff.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(cancellation.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(cancellation.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(libc-cleanup.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(libc-cleanup.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_kill.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_kill.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_mutex_conf.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_mutex_conf.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_mutex_lock.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_mutex_lock.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_mutex_unlock.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_mutex_unlock.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_rwlock_init.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_rwlock_init.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_rwlock_rdlock.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_rwlock_rdlock.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_rwlock_unlock.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_rwlock_unlock.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_rwlock_wrlock.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_rwlock_wrlock.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_self.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_self.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_setcancelstate.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_setcancelstate.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(tpp.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(tpp.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(vars.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(vars.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(scratch_buffer_grow_preserve.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(scratch_buffer_grow_preserve.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(scratch_buffer_set_array_size.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(scratch_buffer_set_array_size.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(_strerror.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(_strerror.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memchr.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memchr.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memmove.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memmove.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(rawmemchr.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(rawmemchr.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(stpcpy.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(stpcpy.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strcasecmp_l.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strcasecmp_l.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strchr.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strchr.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strcpy.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strcpy.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strcspn.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strcspn.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strdup.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strdup.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strncmp.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strncmp.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strnlen.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strnlen.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strrchr.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strrchr.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strstr.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strstr.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memchr_generic.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memchr_generic.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memchr_nosimd.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memchr_nosimd.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memmove_mops.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memmove_mops.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wmempcpy.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wmempcpy.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wcrtomb.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wcrtomb.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(mbsrtowcs.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(mbsrtowcs.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wcsrtombs.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wcsrtombs.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wcsnlen.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wcsnlen.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wcsmbsload.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wcsmbsload.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(mbsrtowcs_l.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(mbsrtowcs_l.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(getdents64.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(getdents64.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(getpid.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(getpid.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sysconf.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sysconf.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sched_getp.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sched_getp.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sched_sets.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sched_sets.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sched_gets.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sched_gets.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sched_yield.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sched_yield.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sched_primax.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sched_primax.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sched_primin.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sched_primin.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(get_child_max.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(get_child_max.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sched_cpucount.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sched_cpucount.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(open64.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(open64.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(read.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(read.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(write.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(write.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(lseek64.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(lseek64.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(getcwd.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(getcwd.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pread64_nocancel.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pread64_nocancel.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(write_nocancel.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(write_nocancel.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(getrlimit64.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(getrlimit64.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(getpagesize.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(getpagesize.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(getdtsz.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(getdtsz.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(tsearch.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(tsearch.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(getclktck.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(getclktck.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(init-misc.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(init-misc.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wctrans.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wctrans.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(towctrans.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(towctrans.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(chk_fail.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(chk_fail.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(readonly-area.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(readonly-area.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-exception.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-exception.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-load.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-load.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-lookup.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-lookup.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-minimal-malloc.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-minimal-malloc.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-misc.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-misc.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-object.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-object.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-origin.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-origin.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-printf.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-printf.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-reloc.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-reloc.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-scope.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-scope.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-setup_hash.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-setup_hash.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-thread_gscope_wait.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-thread_gscope_wait.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-trampoline.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-trampoline.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-cache.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-cache.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-bti.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-bti.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-tlsdesc.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-tlsdesc.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-profstub.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-profstub.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(gconv_open.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(gconv_open.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(gconv.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(gconv.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(gconv_close.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(gconv_close.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(gconv_db.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(gconv_db.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(gconv_conf.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(gconv_conf.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(gconv_builtin.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(gconv_builtin.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(gconv_simple.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(gconv_simple.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(gconv_trans.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(gconv_trans.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(gconv_cache.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(gconv_cache.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(gconv_dl.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(gconv_dl.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(gconv_charset.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(gconv_charset.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(setlocale.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(setlocale.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(findlocale.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(findlocale.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(loadlocale.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(loadlocale.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(loadarchive.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(loadarchive.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(lc-ctype.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(lc-ctype.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(lc-numeric.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(lc-numeric.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(SYS_libc.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(SYS_libc.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C_name.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C_name.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(xlocale.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(xlocale.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(localename.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(localename.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(global-locale.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(global-locale.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strtol.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strtol.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strtol_l.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strtol_l.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(_itoa.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(_itoa.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(funlockfile.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(funlockfile.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(itoa-digits.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(itoa-digits.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(itoa-udigits.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(itoa-udigits.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(printf_fp.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(printf_fp.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(printf_fphex.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(printf_fphex.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(reg-modifier.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(reg-modifier.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(reg-printf.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(reg-printf.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(reg-type.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(reg-type.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(snprintf.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(snprintf.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(vfwprintf-internal.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(vfwprintf-internal.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(errlist.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(errlist.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(errlist-data.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(errlist-data.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(printf-parsewc.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(printf-parsewc.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(filedoalloc.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(filedoalloc.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wfiledoalloc.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wfiledoalloc.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(iogetdelim.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(iogetdelim.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(iogetline.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(iogetline.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(iowpadn.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(iowpadn.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wgenops.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wgenops.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(vsnprintf.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(vsnprintf.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(futex-internal.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(futex-internal.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(nptl-stack.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(nptl-stack.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_once.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(pthread_once.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(argz-addsep.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(argz-addsep.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(argz-ctsep.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(argz-ctsep.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memcmp.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memcmp.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memmem.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(memmem.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strndup.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strndup.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strsep.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strsep.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strtok_r.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strtok_r.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wcslen.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wcslen.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wmemchr.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wmemchr.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wmemcpy.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wmemcpy.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wmemmove.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wmemmove.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wmemset.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wmemset.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(btowc.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(btowc.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wcschrnul.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(wcschrnul.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(lc-time-cleanup.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(lc-time-cleanup.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(opendir.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(opendir.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(closedir.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(closedir.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(rewinddir.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(rewinddir.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(readdir64.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(readdir64.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(fdopendir.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(fdopendir.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(stat64.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(stat64.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(lstat64.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(lstat64.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(openat64.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(openat64.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(isatty.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(isatty.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(openat64_nocancel.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(openat64_nocancel.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(tcgetattr.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(tcgetattr.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-execstack.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-execstack.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-profile.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-profile.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-runtime.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-runtime.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-libc.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-libc.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C-ctype.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C-ctype.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C-messages.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C-messages.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C-monetary.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C-monetary.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C-numeric.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C-numeric.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C-time.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C-time.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C-paper.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C-paper.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C-name.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C-name.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C-address.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C-address.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C-telephone.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C-telephone.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C-measurement.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C-measurement.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C-identification.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C-identification.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C-collate.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(C-collate.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(cmp.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(cmp.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(divrem.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(divrem.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(lshift.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(lshift.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(mul.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(mul.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(mul_1.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(mul_1.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(mul_n.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(mul_n.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(rshift.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(rshift.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sub_n.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(sub_n.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(submul_1.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(submul_1.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dbl2mpn.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dbl2mpn.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(ldbl2mpn.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(ldbl2mpn.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(fpioconst.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(fpioconst.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(itowa-digits.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(itowa-digits.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(cleanup_compat.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(cleanup_compat.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strspn.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(strspn.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(profil.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(profil.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(prof-freq.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(prof-freq.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-close.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-close.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-find_object.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-find_object.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-open.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-open.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-sort-maps.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-sort-maps.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-version.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-version.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(tlsdesc.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(tlsdesc.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-addr-obj.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-addr-obj.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(rtld_static_init.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(rtld_static_init.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(add_n.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(add_n.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(addmul_1.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(addmul_1.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dladdr.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dladdr.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dladdr1.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dladdr1.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dlclose.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dlclose.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dlerror.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dlerror.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dlinfo.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dlinfo.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dlmopen.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dlmopen.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dlopen.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dlopen.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dlsym.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dlsym.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dlvsym.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dlvsym.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(libc_dlerror_result.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(libc_dlerror_result.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(setitimer.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(setitimer.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-call-libc-early-init.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-call-libc-early-init.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-call_fini.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-call_fini.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-deps.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-deps.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-init.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-init.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-lookup-direct.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-lookup-direct.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-addr.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-addr.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-sym.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(dl-sym.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(cas_4_1.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(cas_4_1.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(cas_4_2.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(cas_4_2.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(cas_8_2.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(cas_8_2.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(cas_4_3.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(cas_4_3.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(cas_8_3.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(cas_8_3.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(swp_4_1.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(swp_4_1.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(ldadd_4_1.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(ldadd_4_1.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(swp_4_2.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(swp_4_2.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(ldadd_4_2.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(ldadd_4_2.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(ldset_4_2.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(ldset_4_2.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(swp_8_2.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(swp_8_2.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(ldadd_8_2.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(ldadd_8_2.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(swp_4_3.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(swp_4_3.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(lse-init.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(lse-init.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(letf2.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(letf2.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(unordtf2.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(unordtf2.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(sfp-exceptions.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/libgcc.a(sfp-exceptions.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/libgcc_eh.a(unwind-dw2.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/libgcc_eh.a(unwind-dw2.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/libgcc_eh.a(unwind-dw2-fde-dip.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/libgcc_eh.a(unwind-dw2-fde-dip.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/libgcc_eh.a(unwind-c.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/libgcc_eh.a(unwind-c.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(getauxval.o): compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libc.a(getauxval.o)
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/crtend.o: compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/crtend.o
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/crtn.o: compiled for a little endian system and target is big endian
+/usr/bin/ld: failed to merge target specific data of file /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/crtn.o
+/usr/bin/ld: BFD (GNU Binutils for Debian) 2.40 assertion fail elfnn-aarch64.c:4861
+collect2: fatal error: ld terminated with signal 11 [Segmentation fault]
+compilation terminated.
+aarch64-linux-gnu-gcc -mbig-endian -o config-temp/qemu-conf.exe config-temp/qemu-conf.c
+/usr/bin/ld: /usr/lib/gcc/aarch64-linux-gnu/12/../../../aarch64-linux-gnu/libgcc_s.so.1: error adding symbols: file in wrong format
+collect2: error: ld returned 1 exit status
+riscv64-linux-gnu-gcc -o config-temp/qemu-conf.exe config-temp/qemu-conf.c -static
+x86_64-linux-gnu-gcc -m64 -mcx16 -o config-temp/qemu-conf.exe config-temp/qemu-conf.c -static
+cc -o config-temp/qemu-conf.o -c config-temp/qemu-conf.c
+cc -r -nostdlib -o config-temp/qemu-conf2.o config-temp/qemu-conf.o -lgcc
+riscv64-linux-gnu-gcc -o config-temp/qemu-conf.o -c config-temp/qemu-conf.c
+riscv64-linux-gnu-gcc -r -nostdlib -o config-temp/qemu-conf2.o config-temp/qemu-conf.o -lgcc
+x86_64-linux-gnu-gcc -m64 -mcx16 -o config-temp/qemu-conf.o -c config-temp/qemu-conf.c
+x86_64-linux-gnu-gcc -m64 -mcx16 -r -nostdlib -o config-temp/qemu-conf2.o config-temp/qemu-conf.o -lgcc

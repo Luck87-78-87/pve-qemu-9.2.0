@@ -1,0 +1,1 @@
+/root/qve-iso-build/submodules/pve-qemu/pve-qemu-kvm-9.2.0/build/po/zh_CN/LC_MESSAGES/qemu.mo

@@ -1,0 +1,5 @@
+[wrap-file]
+directory = libblkio
+
+[provide]
+blkio = libblkio_dep
